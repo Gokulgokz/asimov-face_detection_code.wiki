@@ -8,10 +8,11 @@ Files:
 webcam_video_show.cpp  
   face_detect.cpp  
   imgsubcriber.cpp  
+
 For Demo Video : Double Click "face_detection_video.ogv" file
-For Documentation of research : Double Click the "COMPARISON OF VARIOUS FACE DETECTION ALGORITHMS.pdf" file  
-For Documentation of code     : Double Click the "Link to index.html" file  
-For System Design : Double Click the "face_detection_system_design.pdf" file    
+For Documentation of research : Double Click the "Documentation/COMPARISON OF VARIOUS FACE DETECTION ALGORITHMS.pdf"   
+For Documentation of code     : Double Click the "Documentation/Link to index.html" file  
+For System Design : Double Click the "Documentation/face_detection_system_design.pdf" file    
 
 ======================================================================================================================================
 
