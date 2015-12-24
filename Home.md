@@ -4,14 +4,15 @@ face_detection package
 Files:
 
  
-  image_publish.cpp
-  webcam_video_show.cpp
-  face_detect.cpp
-  imgsubcriber.cpp
+  image_publish.cpp   
+webcam_video_show.cpp  
+  face_detect.cpp  
+  imgsubcriber.cpp  
+For Demo Video : Double Click "face_detection_video.ogv" file
+For Documentation of research : Double Click the "COMPARISON OF VARIOUS FACE DETECTION ALGORITHMS.pdf" file  
+For Documentation of code     : Double Click the "Link to index.html" file  
+For System Design : Double Click the "face_detection_system_design.pdf" file    
 
-For Documentation of research : Double Click the "COMPARISON OF VARIOUS FACE DETECTION ALGORITHMS.pdf" file
-For Documentation of code     : Double Click the "Link to index.html" file
-For System Design             : Double Click the "face_detection_system_design.pdf" file
 ======================================================================================================================================
 
 To Run the Package
@@ -81,7 +82,7 @@ To Run the Package
 	
 	Now Image/Video will be visualized in Rviz.
 
-===========================================================The END=========================================================== 
+====================================================================================================================== 
 
    
 
